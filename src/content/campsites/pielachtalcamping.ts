@@ -70,11 +70,11 @@ const pielachtalcamping: CampsiteConfig = {
   saison: { von: "April", bis: "September" },
 
   hero: {
-    aerial: { src: `${IMG}/gallery-a29fdc9521.webp`, alt: "Luftaufnahme vom Pielachtal Camping — Badeteich, Brücke und die Hügel des Mostviertels" },
+    aerial: { src: `${IMG}/gallery-730683c111.webp`, alt: "Luftaufnahme des Pielachtal Camping — Badeteich mit Sandstrand, Stellplätze und die sanften Hügel des Mostviertels" },
   },
 
   breather: {
-    image: { src: `${IMG}/gallery-857b4c32ad.webp`, alt: "Teichufer mit Schlafhütten und den Hügeln des Mostviertels" },
+    image: { src: `${IMG}/gallery-857b4c32ad.webp`, alt: "Badeteich des Pielachtal Camping mit den strohgedeckten Schlafhütten und dem Holzsteg am Teichufer" },
     line: "Stille Wasserflächen, dahinter die sanften Hügel des Mostviertels.",
   },
 
@@ -86,12 +86,12 @@ const pielachtalcamping: CampsiteConfig = {
       {
         title: "Mitten in der Teichlandschaft",
         text: "Das rund 40.000 m² große Areal liegt eingebettet zwischen den Teichen und den sanften Hügeln des Mostviertels.",
-        image: { src: `${IMG}/gallery-730683c111.webp`, alt: "Luftaufnahme vom Pielachtal Camping in der Teichlandschaft" },
+        image: { src: `${IMG}/gallery-a29fdc9521.webp`, alt: "Das Pielachtal Camping aus der Luft — eingebettet in Teiche und die sanften Hügel des Mostviertels" },
       },
       {
         title: "Schlafhütten Zur Birke",
         text: "Zwei strohgedeckte Schlafhütten auf der Zeltwiese — gemütlich für zwei Erwachsene und ein Kind.",
-        image: { src: `${IMG}/gallery-15d50f1796.webp`, alt: "Schlafhütten am Teichufer des Pielachtal Camping" },
+        image: { src: `${IMG}/gallery-15d50f1796.webp`, alt: "Die strohgedeckten Schlafhütten Zur Birke am Teichufer des Pielachtal Camping" },
       },
       {
         title: "Klein und überschaubar",
